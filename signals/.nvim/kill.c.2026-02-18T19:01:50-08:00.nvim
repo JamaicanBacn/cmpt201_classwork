@@ -1,0 +1,32 @@
+#define _POSIX_C_SOURCE 200809
+
+#include <signal.h>
+#include <stdbool.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <wait.h>
+
+
+
+
+void handler( int signum )
+{
+
+}
+
+
+
+int main()
+{
+
+struct sigaction sig;
+sig.sa_handler = handler;
+sig.sa_flags = 0;
+sigemptyset(&sig.sa_mask);
+
+return 1;
+
+}
+

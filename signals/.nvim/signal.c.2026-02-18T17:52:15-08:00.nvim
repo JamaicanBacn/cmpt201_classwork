@@ -1,0 +1,11 @@
+
+
+
+
+void handler(int signum)
+{
+  char* msg = "signal was caught: Terminating";
+  write(STDOUT_FILENO , msg , sizeof(msg));
+
+
+}

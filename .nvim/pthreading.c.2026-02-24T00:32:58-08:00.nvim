@@ -1,0 +1,26 @@
+#include <pthread.h>
+#include <unistd.h>
+#include <stdio.h>
+
+void* func()
+{
+  printf("indside thread\n");
+  return NULL;
+}
+
+int main() {
+
+  pthread_t thread_id;
+
+  void* (*fptr)() = func; 
+
+  // this is going to make a thread
+  // thread id is in thread_id 
+  // function to exec is fptr
+  //
+  int status = pthread_create( &thread_id , NULL , fptr , NULL);
+  sleep(5);
+
+  printf("done");
+
+}
